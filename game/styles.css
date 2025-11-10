@@ -1,0 +1,102 @@
+/* Reset some default styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:  linear-gradient(to bottom right, #9e016f, #0703cf); /* smooth gradient background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+}
+
+
+.container {
+    background-color: rgba(255, 255, 25);/
+    border-radius : 19px; 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3); 
+    text-align: center;
+    width: 350px;
+}
+
+
+.container { background-color: rgba(73, 169, 44, 0.9); 
+    padding: 70px;
+    border-radius: 15px; 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 350px;
+    margin-bottom: 60px;
+    color: #ce1c1c;
+}
+
+/* Input box */
+#user-input {
+    padding: 10px;
+    width: 80%;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 2px solid #aa1414;
+    font-size: 16px;
+    outline: none; 
+    transition: 0.3s;
+}
+
+#user-input:focus {
+    border-color: #00b4d8; 
+    box-shadow: 0 0 10px rgba(0, 180, 216, 0.5); 
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Guess button style */
+#guess-btn {
+    background-color: #8338ec; 
+    color: white;
+}
+
+#guess-btn:hover {
+    background-color: #9a4df0; 
+    box-shadow: 0 5px 15px rgba(156, 29, 29, 0.3);
+}
+
+#play-again {
+    background-color: #00cc66; 
+    color: white;
+}
+
+#play-again:hover {
+    background-color: #33dd88; 
+    box-shadow: 0 5px
+}
+
+button {
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05); /* slight pop effect */
+}
+
+#user-input {
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#resultado {
+    transition: background-color 0.4s, color 0.4s;
+}
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
